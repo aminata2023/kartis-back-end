@@ -1,0 +1,8 @@
+package com.example.paiement.de.ticket.dto.request;
+
+import lombok.Data;
+
+@Data
+public class VilleRequest {
+    private String nomVille;
+}
