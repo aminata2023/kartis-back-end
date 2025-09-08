@@ -14,6 +14,7 @@ public interface UserRepository extends JpaRepository<Users, Long> {
    // List<Users> findAllByOrderById_userDesc();
     // Canal findByCode(String code);
     Optional<Users>  findByUsernameAndPassword(String username, String password);
+    Optional<Users> findBytelephone(String telephone);
 
     
 

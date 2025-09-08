@@ -32,7 +32,7 @@ public class SecurityConfiguration {
                 .authorizeHttpRequests(authorize -> authorize
                                 .requestMatchers("/auth/**").permitAll()
                                 .requestMatchers("/swagger-ui/**", "/v3/api-docs/**", "/swagger-ui.html", "/webjars/**", "/swagger-resources/**").permitAll()
-                                .requestMatchers("/api/v1/getAll", "/api/v1/reservation/read").permitAll()
+                                .requestMatchers("/api/v1/getAll", "/api/v1/reservation/read", "/api/password/forgot","/api/password/verify-otp", "/api/password/reset" ).permitAll()
 
 
                                 .requestMatchers("/api/v1/ville/findAll").permitAll()
